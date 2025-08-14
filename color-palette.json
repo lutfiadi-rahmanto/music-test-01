@@ -1,0 +1,46 @@
+{
+  "global": {},
+  "colors/Mode 1": {
+    "m-blue": {
+      "50": {
+        "value": "#eef2ff",
+        "type": "color"
+      },
+      "100": {
+        "value": "#d9e1ff",
+        "type": "color"
+      },
+      "200": {
+        "value": "#bcccff",
+        "type": "color"
+      },
+      "300": {
+        "value": "#8eabff",
+        "type": "color"
+      },
+      "400": {
+        "value": "#597eff",
+        "type": "color"
+      },
+      "500": {
+        "value": "#3856ff",
+        "type": "color"
+      },
+      "600": {
+        "value": "#1b2df5",
+        "type": "color"
+      },
+      "700": {
+        "value": "#141be1",
+        "type": "color"
+      }
+    }
+  },
+  "$themes": [],
+  "$metadata": {
+    "tokenSetOrder": [
+      "global",
+      "colors/Mode 1"
+    ]
+  }
+}
